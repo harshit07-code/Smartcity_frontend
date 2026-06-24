@@ -1,0 +1,150 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.user-login-container{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+
+    background-image:
+    linear-gradient(
+        rgba(5,20,40,0.75),
+        rgba(5,20,40,0.75)
+    ),
+    url("https://images.pexels.com/photos/466685/pexels-photo-466685.jpeg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+.user-login-card{
+    width:100%;
+    max-width:450px;
+
+    background:rgba(255,255,255,0.96);
+    backdrop-filter:blur(12px);
+
+    padding:40px;
+    border-radius:22px;
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,0.25);
+
+    border-top:5px solid #FF9933;
+    border-bottom:5px solid #138808;
+
+    animation:slideUp 0.7s ease;
+}
+
+.user-login-card h1{
+    text-align:center;
+    color:#0B3D91;
+    margin-bottom:8px;
+    font-size:34px;
+    font-weight:700;
+}
+
+.login-subtitle{
+    text-align:center;
+    color:#666;
+    margin-bottom:28px;
+    font-size:14px;
+    letter-spacing:1px;
+}
+
+.user-login-card form{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+.user-login-card input{
+    padding:15px;
+    border:1px solid #d5d5d5;
+    border-radius:10px;
+    font-size:15px;
+    transition:all 0.3s ease;
+    background:#fafafa;
+}
+
+.user-login-card input:focus{
+    outline:none;
+    border-color:#0B3D91;
+    background:white;
+    box-shadow:0 0 10px rgba(11,61,145,0.2);
+}
+
+.user-login-card button{
+    background:linear-gradient(
+        135deg,
+        #0B3D91,
+        #1565C0
+    );
+
+    color:white;
+    border:none;
+    padding:15px;
+    border-radius:10px;
+
+    font-size:17px;
+    font-weight:600;
+
+    cursor:pointer;
+    transition:all 0.3s ease;
+}
+
+.user-login-card button:hover{
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 8px 20px rgba(11,61,145,0.35);
+}
+
+@keyframes slideUp{
+
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@media(max-width:600px){
+
+    .user-login-card{
+        padding:25px;
+    }
+
+    .user-login-card h1{
+        font-size:28px;
+    }
+
+    .back-btn{
+    margin-top:15px;
+    width:110px;
+    padding:8px 12px;
+    border:none;
+    border-radius:8px;
+    background:#f1f5f9;
+    color:#333;
+    font-size:13px;
+    font-weight:600;
+    cursor:pointer;
+    transition:all 0.3s ease;
+}
+
+.back-btn:hover{
+    background:#dbeafe;
+    color:#0B3D91;
+}
+}

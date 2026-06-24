@@ -1,0 +1,330 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+/* Page */
+
+.complaints-page{
+
+    min-height:100vh;
+
+    padding:30px;
+
+    background-image:
+    linear-gradient(
+        rgba(0,25,55,0.85),
+        rgba(0,25,55,0.85)
+    ),
+    url("https://images.pexels.com/photos/466685/pexels-photo-466685.jpeg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+}
+
+/* Header */
+
+.complaints-header{
+
+    text-align:center;
+
+    margin-bottom:35px;
+}
+
+.complaints-header h1{
+
+    color:white;
+
+    font-size:48px;
+
+    margin-bottom:10px;
+
+    text-shadow:
+    0 4px 20px rgba(0,0,0,0.4);
+}
+
+.complaints-header h2{
+
+    display:inline-block;
+
+    background:rgba(255,255,255,0.15);
+
+    color:white;
+
+    padding:12px 20px;
+
+    border-radius:12px;
+
+    backdrop-filter:blur(10px);
+}
+
+/* Grid */
+
+.complaints-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(380px,1fr));
+
+    gap:25px;
+
+    margin-bottom:40px;
+}
+
+/* Complaint Card */
+
+.complaint-card{
+
+    background:rgba(255,255,255,0.96);
+
+    border-radius:20px;
+
+    padding:22px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.18);
+
+    transition:0.3s;
+}
+
+.complaint-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:
+    0 18px 35px rgba(0,0,0,0.25);
+}
+
+.complaint-card h3{
+
+    color:#0B3D91;
+
+    margin-bottom:15px;
+
+    padding-bottom:10px;
+
+    border-bottom:2px solid #e5e7eb;
+}
+
+.complaint-card p{
+
+    margin:10px 0;
+
+    line-height:1.6;
+
+    color:#444;
+}
+
+/* Buttons */
+
+.button-section{
+
+    display:flex;
+
+    gap:12px;
+
+    margin-top:18px;
+
+    flex-wrap:wrap;
+}
+
+.officer-btn{
+
+    flex:1;
+
+    border:none;
+
+    padding:12px;
+
+    border-radius:10px;
+
+    color:white;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    background:linear-gradient(
+        135deg,
+        #0B3D91,
+        #1565C0
+    );
+
+    transition:0.3s;
+}
+
+.details-btn{
+
+    flex:1;
+
+    border:none;
+
+    padding:12px;
+
+    border-radius:10px;
+
+    color:white;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    background:linear-gradient(
+        135deg,
+        #138808,
+        #1ea54c
+    );
+
+    transition:0.3s;
+}
+
+.officer-btn:hover,
+.details-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Complaint Details Box */
+
+.details-box{
+
+    margin-top:18px;
+
+    padding:18px;
+
+    border-radius:14px;
+
+    background:#eff6ff;
+
+    border-left:5px solid #0B3D91;
+}
+
+.details-box h4{
+
+    color:#0B3D91;
+
+    margin-bottom:12px;
+}
+
+.details-box p{
+
+    margin:8px 0;
+}
+
+/* Officer Box */
+
+.officer-box{
+
+    margin-top:18px;
+
+    padding:18px;
+
+    border-radius:14px;
+
+    background:#f0fdf4;
+
+    border-left:5px solid #138808;
+}
+
+.officer-box h4{
+
+    color:#138808;
+
+    margin-bottom:12px;
+}
+
+.officer-box p{
+
+    margin:8px 0;
+}
+
+/* Back Button */
+
+.back-btn{
+
+    display:block;
+
+    margin:0 auto;
+
+    border:none;
+
+    padding:14px 30px;
+
+    border-radius:12px;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    background:linear-gradient(
+        135deg,
+        #dc3545,
+        #ff5b6a
+    );
+
+    transition:0.3s;
+}
+
+.back-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 10px 20px rgba(220,53,69,0.3);
+}
+
+/* Loading */
+
+.loading-container{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#0B3D91;
+
+    color:white;
+}
+
+.loading-container h2{
+
+    font-size:30px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .complaints-header h1{
+        font-size:34px;
+    }
+
+    .complaints-grid{
+        grid-template-columns:1fr;
+    }
+
+    .button-section{
+        flex-direction:column;
+    }
+
+    .officer-btn,
+    .details-btn{
+        width:100%;
+    }
+}

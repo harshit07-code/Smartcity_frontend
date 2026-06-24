@@ -1,0 +1,183 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+.officer-container{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:30px;
+
+    background-image:
+    linear-gradient(
+        rgba(0,25,55,0.82),
+        rgba(0,25,55,0.82)
+    ),
+    url("https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+}
+
+.officer-card{
+
+    width:100%;
+    max-width:700px;
+
+    background:rgba(255,255,255,0.96);
+
+    backdrop-filter:blur(12px);
+
+    padding:35px;
+
+    border-radius:22px;
+
+    box-shadow:
+    0 15px 40px rgba(0,0,0,0.25);
+}
+
+.back-btn{
+
+    border:none;
+
+    padding:10px 18px;
+
+    border-radius:10px;
+
+    background:#0B3D91;
+
+    color:white;
+
+    cursor:pointer;
+
+    margin-bottom:20px;
+
+    transition:0.3s;
+}
+
+.back-btn:hover{
+
+    transform:translateY(-2px);
+
+    background:#082d6b;
+}
+
+.officer-card h1{
+
+    text-align:center;
+
+    color:#0B3D91;
+
+    margin-bottom:10px;
+
+    font-size:38px;
+}
+
+.subtitle{
+
+    text-align:center;
+
+    color:#666;
+
+    margin-bottom:30px;
+}
+
+.officer-form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+}
+
+.officer-form input,
+.department-dropdown{
+
+    padding:15px;
+
+    border:2px solid #dbe4f0;
+
+    border-radius:12px;
+
+    font-size:15px;
+
+    outline:none;
+
+    transition:0.3s;
+}
+
+.officer-form input:focus,
+.department-dropdown:focus{
+
+    border-color:#0B3D91;
+
+    box-shadow:
+    0 0 10px rgba(11,61,145,0.2);
+}
+
+.create-btn{
+
+    margin-top:10px;
+
+    border:none;
+
+    padding:16px;
+
+    border-radius:12px;
+
+    background:linear-gradient(
+        135deg,
+        #138808,
+        #1ea54c
+    );
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.create-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 10px 20px rgba(19,136,8,0.3);
+}
+
+.create-btn:disabled{
+
+    opacity:0.7;
+
+    cursor:not-allowed;
+}
+
+@media(max-width:768px){
+
+    .officer-card{
+
+        padding:25px;
+    }
+
+    .officer-card h1{
+
+        font-size:30px;
+    }
+}

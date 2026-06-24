@@ -1,0 +1,389 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+.dashboard-container{
+
+    min-height:100vh;
+
+    padding:30px;
+
+    background-image:
+    linear-gradient(
+        rgba(0,25,55,0.85),
+        rgba(0,25,55,0.85)
+    ),
+    url("https://images.pexels.com/photos/325185/pexels-photo-325185.jpeg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+}
+
+.dashboard-overlay{
+    max-width:1400px;
+    margin:auto;
+}
+
+.title{
+
+    text-align:center;
+
+    color:white;
+
+    font-size:48px;
+
+    font-weight:700;
+
+    margin-bottom:10px;
+
+    text-shadow:
+    0 5px 20px rgba(0,0,0,0.4);
+}
+
+.dashboard-subtitle{
+
+    text-align:center;
+
+    color:#dbeafe;
+
+    font-size:17px;
+
+    margin-bottom:30px;
+}
+
+/* Officer Card */
+
+.officer-card{
+
+    background:rgba(255,255,255,0.95);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:20px;
+
+    padding:25px;
+
+    margin-bottom:25px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.2);
+
+    border-left:6px solid #0B3D91;
+}
+
+.officer-card h2{
+
+    color:#0B3D91;
+
+    margin-bottom:15px;
+
+    border-left:5px solid #0B3D91;
+
+    padding-left:10px;
+}
+
+.officer-card p{
+
+    margin:10px 0;
+
+    color:#333;
+
+    font-size:16px;
+}
+
+/* Buttons */
+
+.button-group{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+
+    margin-bottom:30px;
+}
+
+.button-group button{
+
+    border:none;
+
+    color:white;
+
+    padding:14px 22px;
+
+    border-radius:12px;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:all 0.3s ease;
+}
+
+.button-group button:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+    0 10px 20px rgba(0,0,0,0.25);
+}
+
+.all-btn{
+
+    background:linear-gradient(
+        135deg,
+        #0B3D91,
+        #1565C0
+    );
+}
+
+.new-btn{
+
+    background:linear-gradient(
+        135deg,
+        #17a2b8,
+        #36d1dc
+    );
+}
+
+.resolved-btn{
+
+    background:linear-gradient(
+        135deg,
+        #138808,
+        #1ea54c
+    );
+}
+
+.pending-btn{
+
+    background:linear-gradient(
+        135deg,
+        #ff9800,
+        #ffb74d
+    );
+}
+
+.logout{
+
+    background:linear-gradient(
+        135deg,
+        #dc3545,
+        #ff5b6a
+    );
+}
+
+/* Complaint Section */
+
+.section-title{
+
+    text-align:center;
+
+    color:white;
+
+    font-size:28px;
+
+    margin-bottom:25px;
+
+    background:linear-gradient(
+        135deg,
+        #0B3D91,
+        #1565C0
+    );
+
+    padding:15px;
+
+    border-radius:12px;
+
+    box-shadow:
+    0 8px 20px rgba(11,61,145,0.35);
+}
+
+.empty{
+
+    text-align:center;
+
+    color:white;
+
+    font-size:20px;
+
+    margin-top:30px;
+}
+
+/* Complaint Grid */
+
+.complaints-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(380px,1fr));
+
+    gap:25px;
+}
+
+/* Complaint Card */
+
+.complaint-card{
+
+    background:rgba(255,255,255,0.97);
+
+    border-radius:18px;
+
+    padding:20px;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,0.18);
+
+    transition:all 0.3s ease;
+
+    display:flex;
+
+    flex-direction:column;
+}
+
+.complaint-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,0.25);
+}
+
+.complaint-card h3{
+
+    color:#0B3D91;
+
+    margin-bottom:15px;
+
+    font-size:20px;
+}
+
+.complaint-card p{
+
+    margin:8px 0;
+
+    color:#444;
+
+    line-height:1.5;
+}
+
+/* Image Container */
+
+.image-container{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin:15px 0;
+
+    overflow:hidden;
+
+    border-radius:12px;
+
+    background:#f8fafc;
+}
+
+/* Full Image Visible */
+
+.complaint-img{
+
+    width:100%;
+
+    height:auto;
+
+    max-height:500px;
+
+    object-fit:contain;
+
+    border-radius:12px;
+
+    background:#f5f5f5;
+
+    padding:5px;
+
+    margin-top:10px;
+
+    margin-bottom:10px;
+}
+
+/* Update Button */
+
+.update-btn{
+
+    margin-top:auto;
+
+    border:none;
+
+    padding:14px;
+
+    border-radius:10px;
+
+    color:white;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    background:linear-gradient(
+        135deg,
+        #138808,
+        #1ea54c
+    );
+
+    transition:all 0.3s ease;
+}
+
+.update-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 10px 20px rgba(19,136,8,0.35);
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+    .title{
+        font-size:34px;
+    }
+
+    .dashboard-subtitle{
+        font-size:15px;
+    }
+
+    .button-group{
+        flex-direction:column;
+    }
+
+    .button-group button{
+        width:100%;
+    }
+
+    .complaints-grid{
+        grid-template-columns:1fr;
+    }
+
+    .section-title{
+        font-size:22px;
+    }
+}
