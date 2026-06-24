@@ -28,7 +28,7 @@
 
 //             const response = await axios.post(
 
-//                 "http://localhost:8080/department/create",
+//                 "https://smartcitybackend-production-47ef.up.railway.app/department/create",
 //                 department
 
 //             );
@@ -109,7 +109,7 @@
 
 //         try {
 //             const response = await axios.post(
-//                 "http://localhost:8080/department/create",
+//                 "https://smartcitybackend-production-47ef.up.railway.app/department/create",
 //                 department
 //             );
 
@@ -191,7 +191,7 @@ function CreateDepartment() {
         try {
 
             const response = await axios.post(
-                "http://localhost:8080/department/create",
+                "https://smartcitybackend-production-47ef.up.railway.app/department/create",
                 department
             );
 

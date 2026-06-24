@@ -35,7 +35,7 @@
 
 //             const response = await axios.post(
 
-//                 "http://localhost:8080/admin/create",
+//                 "https://smartcitybackend-production-47ef.up.railway.app/admin/create",
 
 //                 admin
 //             );
@@ -136,7 +136,7 @@
 
 //         try {
 //             const response = await axios.post(
-//                 "http://localhost:8080/admin/create",
+//                 "https://smartcitybackend-production-47ef.up.railway.app/admin/create",
 //                 admin
 //             );
 
@@ -232,7 +232,7 @@ function CreateAdmin() {
         try {
 
             const response = await axios.post(
-                "http://localhost:8080/admin/create",
+                "https://smartcitybackend-production-47ef.up.railway.app/admin/create",
                 admin
             );
 

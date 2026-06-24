@@ -32,7 +32,7 @@
 //       try {
 //         // NOTE the endpoint matches the controller: /user/complaint/complaints/user/{userId}
 //         const response = await axios.get(
-//           `http://localhost:8080/user/complaints/user/${userId}`
+//           `https://smartcitybackend-production-47ef.up.railway.app/user/complaints/user/${userId}`
 //         );
 //         console.log("📦 Complaints data:", response.data);
 //         setComplaints(response.data);
@@ -60,7 +60,7 @@
 //     }
 //     try {
 //       const response = await axios.get(
-//         `http://localhost:8080/officer/officerDetails/${officerId}`
+//         `https://smartcitybackend-production-47ef.up.railway.app/officer/officerDetails/${officerId}`
 //       );
 //       setOfficerDetails(prev => ({
 //         ...prev,
@@ -77,7 +77,7 @@
 //   const handleComplaintDetails = async complaintId => {
 //     try {
 //       const response = await axios.get(
-//         `http://localhost:8080/complaint/details/${complaintId}`
+//         `https://smartcitybackend-production-47ef.up.railway.app/complaint/details/${complaintId}`
 //       );
 //       setComplaintDetails(prev => ({
 //         ...prev,
@@ -241,7 +241,7 @@ function UserComplaints() {
       try {
 
         const response = await axios.get(
-          `http://localhost:8080/user/complaints/user/${userId}`
+          `https://smartcitybackend-production-47ef.up.railway.app/user/complaints/user/${userId}`
         );
 
         setComplaints(response.data);
@@ -273,7 +273,7 @@ function UserComplaints() {
     try {
 
       const response = await axios.get(
-        `http://localhost:8080/officer/officerDetails/${officerId}`
+        `https://smartcitybackend-production-47ef.up.railway.app/officer/officerDetails/${officerId}`
       );
 
       setOfficerDetails(prev => ({
@@ -295,7 +295,7 @@ function UserComplaints() {
     try {
 
       const response = await axios.get(
-        `http://localhost:8080/complaint/details/${complaintId}`
+        `https://smartcitybackend-production-47ef.up.railway.app/complaint/details/${complaintId}`
       );
 
       setComplaintDetails(prev => ({

@@ -9,7 +9,7 @@
 // //     const officer = JSON.parse(localStorage.getItem("officer"));
 
 // //     const [complaints, setComplaints] = useState([]);
-// //     const BASE_URL = "http://localhost:8080";
+// //     const BASE_URL = "https://smartcitybackend-production-47ef.up.railway.app";
 
     
 
@@ -30,25 +30,25 @@
 
 // //     const handleTotalComplaints = () => {
 // //         fetchComplaints(
-// //             `http://localhost:8080/officer/complaints/${officer.officerId}`
+// //             `https://smartcitybackend-production-47ef.up.railway.app/officer/complaints/${officer.officerId}`
 // //         );
 // //     };
 
 // //     const handleNewComplaints = () => {
 // //         fetchComplaints(
-// //             `http://localhost:8080/officer/NewComplaints/${officer.officerId}`
+// //             `https://smartcitybackend-production-47ef.up.railway.app/officer/NewComplaints/${officer.officerId}`
 // //         );
 // //     };
 
 // //     const handleResolvedComplaints = () => {
 // //         fetchComplaints(
-// //             `http://localhost:8080/officer/ResolvedComplaints/${officer.officerId}`
+// //             `https://smartcitybackend-production-47ef.up.railway.app/officer/ResolvedComplaints/${officer.officerId}`
 // //         );
 // //     };
 
 // //     const handlePendingComplaints = () => {
 // //         fetchComplaints(
-// //             `http://localhost:8080/officer/PendingComplaints/${officer.officerId}`
+// //             `https://smartcitybackend-production-47ef.up.railway.app/officer/PendingComplaints/${officer.officerId}`
 // //         );
 // //     };
 
@@ -137,7 +137,7 @@
 
 //     const [complaints, setComplaints] = useState([]);
 
-//     const BASE_URL = "http://localhost:8080";
+//     const BASE_URL = "https://smartcitybackend-production-47ef.up.railway.app";
 
 //     const handleLogout = () => {
 //         localStorage.removeItem("officer");
@@ -170,25 +170,25 @@
 // };
 //     const handleTotalComplaints = () => {
 //         fetchComplaints(
-//             `http://localhost:8080/officer/complaints/${officer.officerId}`
+//             `https://smartcitybackend-production-47ef.up.railway.app/officer/complaints/${officer.officerId}`
 //         );
 //     };
 
 //     const handleNewComplaints = () => {
 //         fetchComplaints(
-//             `http://localhost:8080/officer/NewComplaints/${officer.officerId}`
+//             `https://smartcitybackend-production-47ef.up.railway.app/officer/NewComplaints/${officer.officerId}`
 //         );
 //     };
 
 //     const handleResolvedComplaints = () => {
 //         fetchComplaints(
-//             `http://localhost:8080/officer/ResolvedComplaints/${officer.officerId}`
+//             `https://smartcitybackend-production-47ef.up.railway.app/officer/ResolvedComplaints/${officer.officerId}`
 //         );
 //     };
 
 //     const handlePendingComplaints = () => {
 //         fetchComplaints(
-//             `http://localhost:8080/officer/PendingComplaints/${officer.officerId}`
+//             `https://smartcitybackend-production-47ef.up.railway.app/officer/PendingComplaints/${officer.officerId}`
 //         );
 //     };
 
@@ -310,7 +310,7 @@ function OfficerDashboard() {
 
     const [complaints, setComplaints] = useState([]);
 
-    const BASE_URL = "http://localhost:8080";
+    const BASE_URL = "https://smartcitybackend-production-47ef.up.railway.app";
 
     const handleLogout = () => {
         localStorage.removeItem("officer");
@@ -334,25 +334,25 @@ function OfficerDashboard() {
 
     const handleTotalComplaints = () => {
         fetchComplaints(
-            `http://localhost:8080/officer/complaints/${officer.officerId}`
+            `https://smartcitybackend-production-47ef.up.railway.app/officer/complaints/${officer.officerId}`
         );
     };
 
     const handleNewComplaints = () => {
         fetchComplaints(
-            `http://localhost:8080/officer/NewComplaints/${officer.officerId}`
+            `https://smartcitybackend-production-47ef.up.railway.app/officer/NewComplaints/${officer.officerId}`
         );
     };
 
     const handleResolvedComplaints = () => {
         fetchComplaints(
-            `http://localhost:8080/officer/ResolvedComplaints/${officer.officerId}`
+            `https://smartcitybackend-production-47ef.up.railway.app/officer/ResolvedComplaints/${officer.officerId}`
         );
     };
 
     const handlePendingComplaints = () => {
         fetchComplaints(
-            `http://localhost:8080/officer/PendingComplaints/${officer.officerId}`
+            `https://smartcitybackend-production-47ef.up.railway.app/officer/PendingComplaints/${officer.officerId}`
         );
     };
 

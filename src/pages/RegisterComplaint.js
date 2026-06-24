@@ -128,7 +128,7 @@
 
 //         const response = await axios.post(
 
-//             "http://localhost:8080/complaint/register",
+//             "https://smartcitybackend-production-47ef.up.railway.app/complaint/register",
 
 //             formData,
 
@@ -392,7 +392,7 @@ function RegisterComplaint() {
 
             await axios.post(
 
-                "http://localhost:8080/complaint/register",
+                "https://smartcitybackend-production-47ef.up.railway.app/complaint/register",
 
                 formData,
 

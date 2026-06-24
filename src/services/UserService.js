@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API_URL = "http://localhost:8080/user";
+const API_URL = "https://smartcitybackend-production-47ef.up.railway.app/user";
 
 export const registerUser = async (userData) => {
 

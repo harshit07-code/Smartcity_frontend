@@ -23,7 +23,7 @@
 //     try {
 //       // ---- call backend -------------------------------------------------
 //       const response = await axios.post(
-//         "http://localhost:8080/user/login",
+//         "https://smartcitybackend-production-47ef.up.railway.app/user/login",
 //         user
 //       );
 
@@ -120,7 +120,7 @@
 //     try {
 
 //       const response = await axios.post(
-//         "http://localhost:8080/user/login",
+//         "https://smartcitybackend-production-47ef.up.railway.app/user/login",
 //         user
 //       );
 
@@ -227,7 +227,7 @@ function UserLogin() {
     try {
 
       const response = await axios.post(
-        "http://localhost:8080/user/login",
+        "https://smartcitybackend-production-47ef.up.railway.app/user/login",
         user
       );
 

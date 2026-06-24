@@ -34,7 +34,7 @@
 
 //             const response = await axios.post(
 
-//                 "http://localhost:8080/admin/login",
+//                 "https://smartcitybackend-production-47ef.up.railway.app/admin/login",
 
 //                 admin
 
@@ -136,7 +136,7 @@
 
 //             const response = await axios.post(
 
-//                 "http://localhost:8080/admin/login",
+//                 "https://smartcitybackend-production-47ef.up.railway.app/admin/login",
 
 //                 admin
 
@@ -232,7 +232,7 @@ function AdminLogin() {
         try {
 
             const response = await axios.post(
-                "http://localhost:8080/admin/login",
+                "https://smartcitybackend-production-47ef.up.railway.app/admin/login",
                 admin
             );
 

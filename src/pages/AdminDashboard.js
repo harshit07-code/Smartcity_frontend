@@ -34,7 +34,7 @@
 //         try {
 
 //             const response = await axios.get(
-//                 "http://localhost:8080/department/names"
+//                 "https://smartcitybackend-production-47ef.up.railway.app/department/names"
 //             );
 //              console.log(response.data);
 //             setDepartments(response.data);
@@ -53,7 +53,7 @@
 //         try {
 
 //             const response = await axios.get(
-//                 `http://localhost:8080/officer/department/${deptId}`
+//                 `https://smartcitybackend-production-47ef.up.railway.app/officer/department/${deptId}`
 //             );
 
 //             setOfficers(response.data);
@@ -329,7 +329,7 @@ function AdminDashboard() {
         try {
 
             const response = await axios.get(
-                "http://localhost:8080/department/names"
+                "https://smartcitybackend-production-47ef.up.railway.app/department/names"
             );
 
             console.log(response.data);
@@ -353,7 +353,7 @@ function AdminDashboard() {
         try {
 
             const response = await axios.get(
-                `http://localhost:8080/officer/department/${deptId}`
+                `https://smartcitybackend-production-47ef.up.railway.app/officer/department/${deptId}`
             );
 
             setOfficers(response.data);

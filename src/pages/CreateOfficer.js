@@ -25,7 +25,7 @@
 //         try {
 
 //             const response = await axios.post(
-//                 "http://localhost:8080/officer/create",
+//                 "https://smartcitybackend-production-47ef.up.railway.app/officer/create",
 //                 officer
 //             );
 
@@ -119,7 +119,7 @@
 //     const fetchDepartments = async () => {
 //         try {
 //             const response = await axios.get(
-//                 "http://localhost:8080/department/all"
+//                 "https://smartcitybackend-production-47ef.up.railway.app/department/all"
 //             );
 
 //             setDepartments(response.data);
@@ -143,7 +143,7 @@
 //         try {
 
 //             const response = await axios.post(
-//                 "http://localhost:8080/officer/create",
+//                 "https://smartcitybackend-production-47ef.up.railway.app/officer/create",
 //                 officer
 //             );
 
@@ -276,7 +276,7 @@
 //     const fetchDepartments = async () => {
 //         try {
 //             const response = await axios.get(
-//                 "http://localhost:8080/department/all"
+//                 "https://smartcitybackend-production-47ef.up.railway.app/department/all"
 //             );
 
 //             setDepartments(response.data);
@@ -300,7 +300,7 @@
 //         try {
 
 //             const response = await axios.post(
-//                 "http://localhost:8080/officer/create",
+//                 "https://smartcitybackend-production-47ef.up.railway.app/officer/create",
 //                 officer
 //             );
 
@@ -437,7 +437,7 @@ function CreateOfficer() {
     const fetchDepartments = async () => {
         try {
             const response = await axios.get(
-                "http://localhost:8080/department/all"
+                "https://smartcitybackend-production-47ef.up.railway.app/department/all"
             );
 
             setDepartments(response.data);
@@ -461,7 +461,7 @@ function CreateOfficer() {
         try {
 
             const response = await axios.post(
-                "http://localhost:8080/officer/create",
+                "https://smartcitybackend-production-47ef.up.railway.app/officer/create",
                 officer
             );
 

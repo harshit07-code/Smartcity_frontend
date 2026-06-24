@@ -30,7 +30,7 @@
 //       const officer = JSON.parse(localStorage.getItem("officer"));
 
 //       const response = await axios.put(
-//         `http://localhost:8080/updates/${complaint.complaintId}/${officer.officerId}`,
+//         `https://smartcitybackend-production-47ef.up.railway.app/updates/${complaint.complaintId}/${officer.officerId}`,
 
 //         {
 //           status: updateData.status,
@@ -182,7 +182,7 @@ function ComplaintUpdates() {
             const officer = JSON.parse(localStorage.getItem("officer"));
 
             await axios.put(
-                `http://localhost:8080/updates/${complaint.complaintId}/${officer.officerId}`,
+                `https://smartcitybackend-production-47ef.up.railway.app/updates/${complaint.complaintId}/${officer.officerId}`,
                 {
                     status: updateData.status,
                     comment: updateData.comment,

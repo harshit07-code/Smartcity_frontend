@@ -33,7 +33,7 @@
 
 //             const response = await axios.post(
 
-//                 "http://localhost:8080/officer/login",
+//                 "https://smartcitybackend-production-47ef.up.railway.app/officer/login",
 
 //                 {
 //                     email: officer.email,
@@ -137,7 +137,7 @@ function OfficerLogin() {
 
             const response = await axios.post(
 
-                "http://localhost:8080/officer/login",
+                "https://smartcitybackend-production-47ef.up.railway.app/officer/login",
 
                 {
                     email: officer.email,
