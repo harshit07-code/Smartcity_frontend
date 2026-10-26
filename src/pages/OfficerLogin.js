@@ -1,110 +1,9 @@
-// import React, { useState } from "react";
-// import axios from "axios";
-// import { useNavigate } from "react-router-dom";
 
-// function OfficerLogin() {
-
-//     const navigate = useNavigate();
-
-//     const [officer, setOfficer] = useState({
-
-//         email: "",
-//         password: ""
-
-//     });
-
-//     // Handle Input Change
-//     const handleChange = (e) => {
-
-//         setOfficer({
-
-//             ...officer,
-//             [e.target.name]: e.target.value
-
-//         });
-//     };
-
-//     // Handle Login
-//     const handleSubmit = async (e) => {
-
-//         e.preventDefault();
-
-//         try {
-
-//             const response = await axios.post(
-
-//                 "https://smartcitybackend-production-47ef.up.railway.app/officer/login",
-
-//                 {
-//                     email: officer.email,
-//                     password: officer.password
-//                 }
-
-//             );
-
-//             console.log("Officer Data:", response.data);
-
-//             alert("Login Successful");
-//             localStorage.setItem(
-//     "officer",
-//     JSON.stringify(response.data)
-// );
-
-//             // Navigate after login
-//             navigate("/officer-dashboard");
-
-//         } catch (error) {
-
-//             console.log(error);
-
-//             alert("Invalid Credentials");
-//         }
-//     };
-
-//     return (
-
-//         <div>
-
-//             <h1>Officer Login</h1>
-
-//             <form onSubmit={handleSubmit}>
-
-//                 <input
-//                     type="email"
-//                     name="email"
-//                     placeholder="Officer Email"
-//                     value={officer.email}
-//                     onChange={handleChange}
-//                 />
-
-//                 <br /><br />
-
-//                 <input
-//                     type="password"
-//                     name="password"
-//                     placeholder="Officer Password"
-//                     value={officer.password}
-//                     onChange={handleChange}
-//                 />
-
-//                 <br /><br />
-
-//                 <button type="submit">
-
-//                     Login
-
-//                 </button>
-
-//             </form>
-
-//         </div>
-//     );
-// }
-
-// export default OfficerLogin;
 
 import React, { useState } from "react";
 import axios from "axios";
+import api from "../api";
+
 import { useNavigate } from "react-router-dom";
 import "../styles/OfficerLogin.css";
 
@@ -135,17 +34,13 @@ function OfficerLogin() {
 
         try {
 
-            const response = await axios.post(
-
-                "https://smartcitybackend-production-47ef.up.railway.app/officer/login",
-
-                {
-                    email: officer.email,
-                    password: officer.password
-                }
-
-            );
-
+            const response = await api.post(
+    "/officer/login",
+    {
+        email: officer.email,
+        password: officer.password
+    }
+);
             console.log("Officer Data:", response.data);
 
             alert("Login Successful");
